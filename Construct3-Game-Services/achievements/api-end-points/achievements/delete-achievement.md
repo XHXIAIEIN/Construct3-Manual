@@ -1,7 +1,7 @@
 ---
 title: "Delete an Achievement"
 source: "https://www.construct.net/en/game-services/manuals/game-services/achievements/api-end-points/achievements/delete-achievement"
-release: 506.4
+release: 515
 ---
 
 ## On this page

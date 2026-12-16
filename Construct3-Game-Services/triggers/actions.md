@@ -1,7 +1,7 @@
 ---
 title: "Actions"
 source: "https://www.construct.net/en/game-services/manuals/game-services/triggers/actions"
-release: 506.4
+release: 515
 ---
 
 ## On this page

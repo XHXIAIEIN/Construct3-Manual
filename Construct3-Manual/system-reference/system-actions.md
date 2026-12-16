@@ -1,7 +1,7 @@
 ---
 title: "System actions"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/system-reference/system-actions"
-release: 506.4
+release: 515
 ---
 
 ## On this page
@@ -192,6 +192,9 @@ Recreate the objects in a rectangular area of the layout as they appear in the L
 
 **Restart layout**  
 Restart the current layout. Note that unlike *Go to layout*, this action resets all event groups to their initial activation state. Global variables keep their current value - they are not reset. To reset them use the system action *Reset global variables*.
+
+**Set layout ambient light color**  
+Set the ambient light color of the current layout. Only applicable when 3D lighting is in use. See [Layout properties](../project-primitives/layouts.md) for more information.
 
 **Set layout angle**  
 Rotate an entire [layout](../project-primitives/layouts.md) by a number of degrees. This rotates all the layers in the layout.

@@ -1,7 +1,7 @@
 ---
 title: "Layout script interface"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/scripting/scripting-reference/layout-interfaces/ilayout"
-release: 506.4
+release: 515
 ---
 
 ## On this page
@@ -108,6 +108,9 @@ A string of the layout's sampling mode, which is one of `"auto"`, `"nearest"`, `
 
 **activeSampling**  
 A read-only string with the layout's active sampling mode. This is only different to `sampling` when the sampling mode is `"auto"`: in this case the active sampling mode is inherited from the project setting.
+
+**ambientLightColor**  
+Set or get the ambient light color of the current layout as an array of three RGB components in 0-1 range. Only applicable when 3D lighting is in use. See [Layout properties](../../../project-primitives/layouts.md) for more information.
 
 **scale**  
 Set or get the layout scale, with `1` being the default scale, `2` being 2x scale, etc. This scales all the layers in the layout, taking in to account their scale rate property.

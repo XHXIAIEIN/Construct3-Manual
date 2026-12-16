@@ -1,7 +1,7 @@
 ---
 title: "Function"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/plugin-reference/function"
-release: 506.4
+release: 515
 ---
 
 ## On this page

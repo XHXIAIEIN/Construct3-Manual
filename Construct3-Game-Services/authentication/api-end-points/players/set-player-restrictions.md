@@ -1,7 +1,7 @@
 ---
 title: "Set Player Restrictions"
 source: "https://www.construct.net/en/game-services/manuals/game-services/authentication/api-end-points/players/set-player-restrictions"
-release: 506.4
+release: 515
 ---
 
 ## On this page

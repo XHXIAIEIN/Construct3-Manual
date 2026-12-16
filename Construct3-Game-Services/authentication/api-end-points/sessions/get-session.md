@@ -1,7 +1,7 @@
 ---
 title: "Get a Session"
 source: "https://www.construct.net/en/game-services/manuals/game-services/authentication/api-end-points/sessions/get-session"
-release: 506.4
+release: 515
 ---
 
 ## On this page

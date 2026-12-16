@@ -1,7 +1,7 @@
 ---
 title: "Line-of-sight behavior script interface"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/scripting/scripting-reference/behavior-interfaces/line-of-sight"
-release: 506.4
+release: 515
 ---
 
 ## On this page
@@ -28,6 +28,9 @@ Set or get the maximum distance in pixels that line-of-sight can reach. If an ob
 **coneOfView**  
 Set or get the angle in radians of the cone of view in which the object can have line-of-sight to other objects, relative to the current angle of the object.
 
+> **Tip**  
+> This is only applicable to 2D checks.
+
 **addObstacle(iObjectClass)**  
 If the *Obstacles* property is *Custom*, adds the given [IObjectClass](../../../scripting/scripting-reference/object-interfaces/iobjectclass.md) as another kind of object to count as an obstruction to line-of-sight.
 
@@ -41,12 +44,24 @@ If the *Obstacles* property is *Custom*, clears all obstacles added with the `ad
 > Note that while this is a method for the instance, it affects the entire behavior.
 
 **hasLOStoPosition(x, y)**  
-Returns a boolean indicating if the object currently has line-of-sight to a position in layout co-ordinates, respecting the range and cone of view.
+Returns a boolean indicating if the object currently has line-of-sight to a position in layout co-ordinates, respecting the range and (for 2D only) the cone of view.
+
+**hasLOStoPosition3d(x, y, z)**  
+Returns a boolean indicating if the object currently has line-of-sight to a position in layout co-ordinates, respecting the range and (for 2D only) the cone of view.
 
 **hasLOSBetweenPositions(fromX, fromY, fromAngle, toX, toY)**  
-Returns a boolean indicating if there is line-of-sight between any two positions in the layout, instead of using the object's own position. This respects the range and cone of view, based on *fromAngle*, which is in radians.
+Returns a boolean indicating if there is line-of-sight between any two positions in the layout, instead of using the object's own position. This respects the range, and the 2D variant respects the cone of view based on *fromAngle* which is in radians.
+
+**hasLOSBetweenPositions3d(fromX, fromY, fromZ, toX, toY, toZ)**  
+Returns a boolean indicating if there is line-of-sight between any two positions in the layout, instead of using the object's own position. This respects the range, and the 2D variant respects the cone of view based on *fromAngle* which is in radians.
 
 **castRay(fromX, fromY, toX, toY, useCollisionCells = true)**  
+Check for obstacle intersection between any two positions in the layout, returning a `ILOSBehaviorRay` interface representing the result. Check the `didCollide` property of the returned interface to identify if an intersection was found. The other properties of the interface indicate the hit position, normal and reflection angle, if an intersection was found. For more information see the documentation of the `ILOSBehaviorRay` interface below. The *useCollisionCells* parameter specifies whether to use the [collision cells optimisation](https://www.construct.net/en/blogs/ashleys-blog-2/collision-cell-optimisation-914) when testing line of sight. Usually this is faster, but in some cases over extremely long distances it can be slower.
+
+> **Tip**  
+> This method ignores the range and cone of view, to allow raycasting anywhere in the layout.
+
+**castRay3d(fromX, fromY, fromZ, toX, toY, toZ, useCollisionCells = true)**  
 Check for obstacle intersection between any two positions in the layout, returning a `ILOSBehaviorRay` interface representing the result. Check the `didCollide` property of the returned interface to identify if an intersection was found. The other properties of the interface indicate the hit position, normal and reflection angle, if an intersection was found. For more information see the documentation of the `ILOSBehaviorRay` interface below. The *useCollisionCells* parameter specifies whether to use the [collision cells optimisation](https://www.construct.net/en/blogs/ashleys-blog-2/collision-cell-optimisation-914) when testing line of sight. Usually this is faster, but in some cases over extremely long distances it can be slower.
 
 > **Tip**  
@@ -66,13 +81,19 @@ Read-only boolean indicating whether an intersection was found.
 > The rest of the properties on this interface are only set if `didCollide` is `true`.
 
 **hitX**  
-If *didCollide* is true, the read-only position of the first obstacle the ray intersected, in layout co-ordinates. The method returns both values at the same time.
+If *didCollide* is true, the read-only position of the first obstacle the ray intersected, in layout co-ordinates. The methods return two or three values at the same time as an array.
 
 **hitY**  
-If *didCollide* is true, the read-only position of the first obstacle the ray intersected, in layout co-ordinates. The method returns both values at the same time.
+If *didCollide* is true, the read-only position of the first obstacle the ray intersected, in layout co-ordinates. The methods return two or three values at the same time as an array.
+
+**hitZ**  
+If *didCollide* is true, the read-only position of the first obstacle the ray intersected, in layout co-ordinates. The methods return two or three values at the same time as an array.
 
 **getHitPosition()**  
-If *didCollide* is true, the read-only position of the first obstacle the ray intersected, in layout co-ordinates. The method returns both values at the same time.
+If *didCollide* is true, the read-only position of the first obstacle the ray intersected, in layout co-ordinates. The methods return two or three values at the same time as an array.
+
+**getHitPosition3d()**  
+If *didCollide* is true, the read-only position of the first obstacle the ray intersected, in layout co-ordinates. The methods return two or three values at the same time as an array.
 
 **hitDistance**  
 If *didCollide* is true, the read-only distance between the ray start point and the hit position.
@@ -81,25 +102,37 @@ If *didCollide* is true, the read-only distance between the ray start point and 
 If *didCollide* is true, the read-only UID of the instance that was the first obstacle the ray intersected.
 
 **getNormalX(length)**  
-If *didCollide* is true, returns a position at a given distance along the surface normal vector. The `getNormal()` variant returns both values at the same time.
+If *didCollide* is true, returns a position at a given distance along the surface normal vector. The `getNormal()` and `getNormal3d()` variants returns two or three values at the same time as an array.
 
 **getNormalY(length)**  
-If *didCollide* is true, returns a position at a given distance along the surface normal vector. The `getNormal()` variant returns both values at the same time.
+If *didCollide* is true, returns a position at a given distance along the surface normal vector. The `getNormal()` and `getNormal3d()` variants returns two or three values at the same time as an array.
+
+**getNormalZ(length)**  
+If *didCollide* is true, returns a position at a given distance along the surface normal vector. The `getNormal()` and `getNormal3d()` variants returns two or three values at the same time as an array.
 
 **getNormal(length)**  
-If *didCollide* is true, returns a position at a given distance along the surface normal vector. The `getNormal()` variant returns both values at the same time.
+If *didCollide* is true, returns a position at a given distance along the surface normal vector. The `getNormal()` and `getNormal3d()` variants returns two or three values at the same time as an array.
+
+**getNormal3d(length)**  
+If *didCollide* is true, returns a position at a given distance along the surface normal vector. The `getNormal()` and `getNormal3d()` variants returns two or three values at the same time as an array.
 
 **normalAngle**  
 If *didCollide* is true, the read-only angle of the surface normal at the point of intersection, in radians.
 
 **getReflectionX(length)**  
-If *didCollide* is true, returns a position at a given distance along the reflection vector. The `getReflection()` variant returns both values at the same time.
+If *didCollide* is true, returns a position at a given distance along the reflection vector. The `getReflection()` and `getReflection3d()` variants return two or three values at the same time as an array.
 
 **getReflectionY(length)**  
-If *didCollide* is true, returns a position at a given distance along the reflection vector. The `getReflection()` variant returns both values at the same time.
+If *didCollide* is true, returns a position at a given distance along the reflection vector. The `getReflection()` and `getReflection3d()` variants return two or three values at the same time as an array.
+
+**getReflectionz(length)**  
+If *didCollide* is true, returns a position at a given distance along the reflection vector. The `getReflection()` and `getReflection3d()` variants return two or three values at the same time as an array.
 
 **getReflection(length)**  
-If *didCollide* is true, returns a position at a given distance along the reflection vector. The `getReflection()` variant returns both values at the same time.
+If *didCollide* is true, returns a position at a given distance along the reflection vector. The `getReflection()` and `getReflection3d()` variants return two or three values at the same time as an array.
+
+**getReflection3d(length)**  
+If *didCollide* is true, returns a position at a given distance along the reflection vector. The `getReflection()` and `getReflection3d()` variants return two or three values at the same time as an array.
 
 **reflectionAngle**  
-If *didCollide* is true, the read-only angle of the reflection at the point of intersection, in radians.
+If *didCollide* is true, the read-only angle of the reflection at the point of intersection, in radians. This is only applicable for 2D checks.

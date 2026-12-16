@@ -1,7 +1,7 @@
 ---
 title: "Team Player Object"
 source: "https://www.construct.net/en/game-services/manuals/game-services/leaderboards/api-objects/team-player"
-release: 506.4
+release: 515
 ---
 
 ## On this page
@@ -15,7 +15,7 @@ release: 506.4
 
 ```json
 {
-  "currentScore": 95,
+  "currentScore": 88,
   "formattedScore": "QZ83a",
   "player": { ... }
 }

@@ -1,7 +1,7 @@
 ---
 title: "Update a Channel"
 source: "https://www.construct.net/en/game-services/manuals/game-services/broadcasts/api-end-points/channels/update-channel"
-release: 506.4
+release: 515
 ---
 
 ## On this page

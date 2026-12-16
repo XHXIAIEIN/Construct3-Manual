@@ -1,7 +1,7 @@
 ---
 title: "Common conditions"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/plugin-reference/common-features/common-conditions"
-release: 506.4
+release: 515
 ---
 
 ## On this page
@@ -47,13 +47,13 @@ True if the object is currently visible. Invert to test if invisible. This only 
 ## Collisions
 
 **Is overlapping another object**  
-True if any instance is overlapping any instance of another object. Collision polygons are taken in to account (if any), as well as the object's size and rotation. The *offset* variant will test for an overlap at an offset from the first object. For example, testing for an overlap at an offset of (100, 0) will temporarily move the object to the right 100 pixels, test for the overlap, then move it back again.
+True if any instance is overlapping any instance of another object. Collision polygons/meshes are taken in to account (if any), as well as the object's size and rotation. The *offset* variant will test for an overlap at an offset from the first object. For example, testing for an overlap at an offset of (100, 0, 0) will temporarily move the object to the right 100 pixels, test for the overlap, then move it back again.
 
 **Is overlapping at offset**  
-True if any instance is overlapping any instance of another object. Collision polygons are taken in to account (if any), as well as the object's size and rotation. The *offset* variant will test for an overlap at an offset from the first object. For example, testing for an overlap at an offset of (100, 0) will temporarily move the object to the right 100 pixels, test for the overlap, then move it back again.
+True if any instance is overlapping any instance of another object. Collision polygons/meshes are taken in to account (if any), as well as the object's size and rotation. The *offset* variant will test for an overlap at an offset from the first object. For example, testing for an overlap at an offset of (100, 0, 0) will temporarily move the object to the right 100 pixels, test for the overlap, then move it back again.
 
 **On collision with another object**  
-Triggered upon the first time any instance starts overlapping any instance of another object. The collision polygons are taken in to account if set, as well as the object's size and rotation.
+Triggered upon the first time any instance starts overlapping any instance of another object. The collision polygons/meshes are taken in to account if set, as well as the object's size and rotation.
 
 ## Hierarchy
 

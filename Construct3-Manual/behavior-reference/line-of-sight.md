@@ -1,7 +1,7 @@
 ---
 title: "Line-of-sight behavior"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/behavior-reference/line-of-sight"
-release: 506.4
+release: 515
 ---
 
 ## On this page
@@ -15,7 +15,9 @@ release: 506.4
 
 The **Line-of-sight (LOS) behavior** allows the ability to check if two objects can "see" each other. More precisely, it will check if there are any obstacles blocking a line between the two objects. [Click here to open an example of Line-of-sight.](https://editor.construct.net/#open=line-of-sight)
 
-Line-of-sight can also perform *Raycasting*. Normal line-of-sight checks there are no obstacles in a straight line between two objects. With raycasting, if there is an obstacle in the way, you can find the exact position of the obstacle in the way, as well as the surface normal and angle of reflection. The [Instant hit laser example](https://editor.construct.net/#open=instant-hit-laser) provides a demonstration of how to use raycasting.
+The LOS behavior can also perform *Raycasting*. Normal line-of-sight checks there are no obstacles in a straight line between two objects. With raycasting, if there is an obstacle in the way, you can find the exact position of the obstacle in the way, as well as the surface normal and angle of reflection. The [Instant hit laser example](https://editor.construct.net/#open=instant-hit-laser) provides a demonstration of how to use raycasting.
+
+The LOS behavior supports both line-of-sight and raycasting checks in both 2D and 3D. Note that a 2D check is not equivalent to a 3D check with the Z co-ordinate of zero: a 2D check only examines the X and Y axes, and so may count as intersecting any object anywhere on the Z axis, whereas a 3D check with a Z co-ordinate of zero will only count as intersecting objects at that location on the Z axis.
 
 ### Scripting
 
@@ -32,22 +34,34 @@ The maximum distance in pixels that line-of-sight can reach. If an object is fur
 **Cone of view**  
 The angle of the cone of view in which the object can have line-of-sight to other objects, relative to the current angle of the object. For example if this is 180, then the object can have line-of-sight to any objects anywhere in front of it, but never behind it. If 360, the object can have line-of-sight to objects at any angle.
 
+> **Tip**  
+> This setting is only used for 2D checks.
+
 **Use collision cells**  
 Whether to use the [collision cells optimisation](https://www.construct.net/en/blogs/ashleys-blog-2/collision-cell-optimisation-914) when testing line of sight. Usually this is faster, but in some cases over extremely long distances it can be slower.
 
 ## Line-of-sight conditions
 
 **Has LOS to object**  
-Check if the object currently has line-of-sight to another object. For the condition to be true, the object must be within range, within the cone of view, and with no obstacles in the way of a straight line between the two objects. This condition also picks the instances of the chosen object that are in the line of sight. By default this checks if there is line-of-sight to the object origin, but you can optionally specify an image point instead.
+Check if the object currently has line-of-sight to another object. For the condition to be true, the object must be within range, within the cone of view (for the 2D variant only), and with no obstacles in the way of a straight line between the two objects. This condition also picks the instances of the chosen object that are in the line of sight. By default this checks if there is line-of-sight to the object origin, but you can optionally specify an image point instead.
+
+**Has LOS to object 3D**  
+Check if the object currently has line-of-sight to another object. For the condition to be true, the object must be within range, within the cone of view (for the 2D variant only), and with no obstacles in the way of a straight line between the two objects. This condition also picks the instances of the chosen object that are in the line of sight. By default this checks if there is line-of-sight to the object origin, but you can optionally specify an image point instead.
 
 **Has LOS to position**  
-Check if the object currently has line-of-sight to a position in the layout. For the condition to be true, the object must be within range, within the cone of view, and with no obstacles in the way of a straight line between the two objects.
+Check if the object currently has line-of-sight to a position in the layout. For the condition to be true, the object must be within range, within the cone of view (for the 2D variant only), and with no obstacles in the way of a straight line between the two objects.
+
+**Has LOS to position 3D**  
+Check if the object currently has line-of-sight to a position in the layout. For the condition to be true, the object must be within range, within the cone of view (for the 2D variant only), and with no obstacles in the way of a straight line between the two objects.
 
 **Has LOS between positions**  
 Check if there is line-of-sight between any two positions in the layout, instead of using the object's own position.
 
+**Has LOS between positions 3D**  
+Check if there is line-of-sight between any two positions in the layout, instead of using the object's own position.
+
 **Ray intersected**  
-Use after a *Cast ray* action to determine if the ray intersected with any obstacle.
+Use after a *Cast ray* or *Cast ray 3D* action to determine if the ray intersected with any obstacle.
 
 ## Line-of-sight actions
 
@@ -69,6 +83,12 @@ Check for obstacle intersection between any two positions in the layout. This se
 > **Tip**  
 > This action ignores the range and cone of view properties, to allow raycasting anywhere in the layout.
 
+**Cast ray 3D**  
+Check for obstacle intersection between any two positions in the layout. This sets the *Ray intersected* condition true or false depending on if the ray intersected an obstacle; typically this can be checked in a sub-event after the action. If the ray did intersect an obstacle, the hit, normal and reflection expressions are set according to the obstacle that was hit.
+
+> **Tip**  
+> This action ignores the range and cone of view properties, to allow raycasting anywhere in the layout.
+
 ## Line-of-sight expressions
 
 **ConeOfView**  
@@ -83,6 +103,9 @@ If *Ray intersected* is true, the position of the first obstacle the ray interse
 **HitY**  
 If *Ray intersected* is true, the position of the first obstacle the ray intersected, in layout co-ordinates.
 
+**HitZ**  
+If *Ray intersected* is true, the position of the first obstacle the ray intersected, in layout co-ordinates.
+
 **HitDistance**  
 If *Ray intersected* is true, the distance between the ray start point and the hit position.
 
@@ -90,7 +113,7 @@ If *Ray intersected* is true, the distance between the ray start point and the h
 If *Ray intersected* is true, the UID of the instance that was the first obstacle the ray intersected.
 
 **NormalAngle**  
-If *Ray intersected* is true, the angle of the surface normal at the point of intersection, in degrees.
+If *Ray intersected* is true, the angle of the surface normal at the point of intersection, in degrees. This is only set for 2D checks.
 
 **NormalX(length)**  
 If *Ray intersected* is true, return a position at a given distance along the surface normal vector.
@@ -98,11 +121,17 @@ If *Ray intersected* is true, return a position at a given distance along the su
 **NormalY(length)**  
 If *Ray intersected* is true, return a position at a given distance along the surface normal vector.
 
+**NormalZ(length)**  
+If *Ray intersected* is true, return a position at a given distance along the surface normal vector.
+
 **ReflectionAngle**  
-If *Ray intersected* is true, the angle of the reflection at the point of intersection, in degrees.
+If *Ray intersected* is true, the angle of the reflection at the point of intersection, in degrees. This is only set for 2D checks.
 
 **ReflectionX(length)**  
 If *Ray intersected* is true, return a position at a given distance along the reflection vector.
 
 **ReflectionY(length)**  
+If *Ray intersected* is true, return a position at a given distance along the reflection vector.
+
+**ReflectionZ(length)**  
 If *Ray intersected* is true, return a position at a given distance along the reflection vector.

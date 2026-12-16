@@ -1,7 +1,7 @@
 ---
 title: "Timeline property keyframe"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/project-primitives/timelines/property-keyframe"
-release: 506.4
+release: 515
 ---
 
 ## On this page

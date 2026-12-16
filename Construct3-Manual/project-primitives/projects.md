@@ -1,17 +1,19 @@
 ---
 title: "Projects"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/project-primitives/projects"
-release: 506.4
+release: 515
 ---
 
 ## On this page
 
 - [Project properties](#project-properties)
 - [About](#about)
+- [Platform specific](#platform-specific)
 - [Colors](#colors)
 - [Startup](#startup)
 - [Display](#display)
 - [Advanced](#advanced)
+- [Compatibility settings](#compatibility-settings)
 - [Editor](#editor)
 
 ---
@@ -57,6 +59,11 @@ A support or contact email address for the project. Some exporters use this to f
 
 **Website**  
 A link to the author's website or other related web address. Your site should be hosted securely (with https://). Some exporters use this to fill out the *Website* field of the published app.
+
+## Platform specific
+
+**Android App Category**  
+For Android exports only, the app category to specify. This corresponds to the [android:appCategory](https://developer.android.com/guide/topics/manifest/application-element#appCategory) attribute of `<application>` in the app manifest file. This is important for restricting the orientation, since as of Android 16 the system will only allow orientation restrictions for apps in the game category.
 
 ## Colors
 
@@ -198,6 +205,14 @@ Sets how to allocate UIDs for newly created instances in the editor. The default
 
 **Save LLM context file**  
 By default Construct saves a file named *llm-context.md* with your project, providing additional context to help AI tools understand the structure of a Construct project. Uncheck this if you would prefer that Construct does not create this file.
+
+## Compatibility settings
+
+**Collisions mode**  
+Whether the project's collision checks should work in 2D or 3D. In 3D mode, 3D collision meshes are supported and the Z axis is taken into account when testing collisions. In 2D mode 3D collision meshes are not supported and the Z axis is disregarded, meaning collisions are only checked on the X and Y axis and any use of 3D collision meshes will only check the object box.
+
+> **Tip**  
+> This setting exists only for backwards compatibility. Construct used to check all collisions in 2D mode, but later added support for 3D collisions. However existing projects cannot be automatically switched to using 3D collisions without risking breaking them, because it is possible for a project to depend on collisions being checked only in 2D in order to work correctly. Therefore while this setting defaults to 3D mode for new projects, it defaults to 2D mode for older projects to ensure they keep working as expected.
 
 ## Editor
 

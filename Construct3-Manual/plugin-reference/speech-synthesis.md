@@ -1,7 +1,7 @@
 ---
 title: "Speech synthesis"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/plugin-reference/speech-synthesis"
-release: 506.4
+release: 515
 ---
 
 ## On this page

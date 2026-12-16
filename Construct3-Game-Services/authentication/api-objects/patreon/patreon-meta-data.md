@@ -1,7 +1,7 @@
 ---
 title: "Meta Data Object"
 source: "https://www.construct.net/en/game-services/manuals/game-services/authentication/api-objects/patreon/patreon-meta-data"
-release: 506.4
+release: 515
 ---
 
 ## On this page

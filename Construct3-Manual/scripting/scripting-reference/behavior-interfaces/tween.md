@@ -1,7 +1,7 @@
 ---
 title: "Tween behavior script interface"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/scripting/scripting-reference/behavior-interfaces/tween"
-release: 506.4
+release: 515
 ---
 
 ## On this page

@@ -1,7 +1,7 @@
 ---
 title: "Bars"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/interface/bars"
-release: 506.4
+release: 515
 ---
 
 ## On this page

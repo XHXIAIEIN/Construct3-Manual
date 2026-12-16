@@ -1,7 +1,7 @@
 ---
 title: "Sub-events"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/project-primitives/events/sub-events"
-release: 506.4
+release: 515
 ---
 
 ## On this page

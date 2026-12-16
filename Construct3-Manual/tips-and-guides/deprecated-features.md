@@ -1,11 +1,12 @@
 ---
 title: "Deprecated features"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/tips-and-guides/deprecated-features"
-release: 506.4
+release: 515
 ---
 
 ## On this page
 
+- [2D collision mode](#2d-collision-mode)
 - [Z axis scale 'Normalized'](#z-axis-scale-normalized)
 - [3D shape 'Z tiling factor'](#updating-projects-to-regular-mode)
 - [Legacy SDK v1 plugins/behaviors](#3d-shape-z-tiling-factor)
@@ -25,6 +26,10 @@ When you open a project, Construct will warn you of any deprecated or retired fe
 You can view the deprecated feature list for a project at any time, including if you previously checked *Don't show again for this project* in the dialog, by right-clicking the project name in the Project Bar and selecting `Tools › View deprecated features`. If the option does not appear, it means the project does not use any deprecated features.
 
 This guide covers every type of deprecation or retirement warning and describes steps to take to stop using the affected feature.
+
+## 2D collision mode
+
+For many years Construct was a 2D engine and only checked collisions in 2D. Over time some 3D features were added, such as the ability to move Sprites on the Z axis, but collisions remained being checked only in 2D. In 2026 support for 3D collisions was added and made the default for new projects. However older projects could not be automatically switched over to 3D collision mode as it is possible for a project to depend on collisions only being checked in 2D in order to work correctly. Therefore there is a *Collisions mode* project property in the *Compatibility settings* section which controls whether collisions are checked in 2D or 3D. 2D mode is a legacy option for older projects only and should be treated as deprecated - do not use it for new projects, and if possible, update older projects using 2D mode to use 3D mode instead.
 
 ## Z axis scale 'Normalized'
 

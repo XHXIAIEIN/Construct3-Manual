@@ -1,7 +1,7 @@
 ---
 title: "Post a Score"
 source: "https://www.construct.net/en/game-services/manuals/game-services/leaderboards/api-end-points/scores/post-score"
-release: 506.4
+release: 515
 ---
 
 ## On this page
