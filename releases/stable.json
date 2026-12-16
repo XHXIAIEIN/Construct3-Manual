@@ -1,6 +1,24 @@
 [
   {
     "branchName": "Stable",
+    "releaseName": "r515",
+    "shortDescription": "Stable release: 3D collisions; 3D model improvements; JPEG XL & more",
+    "publishDate": 1797246191,
+    "publishDateISO": "2026-12-14T11:03:11.362Z",
+    "viewDetailsURL": "https://www.construct.net/en/make-games/releases/stable/r515",
+    "launchURL": "https://editor.construct.net",
+    "notes": "It's a new stable release of Construct! If you're updating from the last stable release r506.4 then this update includes changes from [r507](https://www.construct.net/en/make-games/releases/beta/r507), [r508](https://www.construct.net/en/make-games/releases/beta/r508), [r509](https://www.construct.net/en/make-games/releases/beta/r509), [r510](https://www.construct.net/en/make-games/releases/beta/r510), [r511](https://www.construct.net/en/make-games/releases/beta/r511), [r512](https://www.construct.net/en/make-games/releases/beta/r512), [r513](https://www.construct.net/en/make-games/releases/beta/r513), [r514](https://www.construct.net/en/make-games/releases/beta/r514) and [r514.2](https://www.construct.net/en/make-games/releases/beta/r514-2). Highlights include:\n\n⭐ Support for **3D collisions!** Now you can handle collisions in true 3D for 3D models, 2D objects with 3D rotation, and even 3D mesh distortion. Note that 3D collisions could make existing projects work differently, so it remains an opt-in: set the project property 'Collision mode' to 3D to enable it. New projects default to 3D collisions enabled.\n\n⭐ The **Line-of-sight behavior** now also supports 3D including casting rays, allowing for instantly identifying where a line hits something in 3D\n\n⭐ Lots more **3D model updates** including improvements for morph target animations and the import process, a new default model, unique icons, and support for the authored origin\n\n⭐ Support for **JPEG XL** images when exporting your project for even smaller file sizes (in both lossless and lossy modes!), as well as support for importing JPEG XL images to the editor\n\n⭐ 7 new example projects including a new demo game *Bug Jam*\n\n⭐ Many more improvements, changes and fixes\n\nPlease note this release also **changes the Google Drive cloud save interface**. The new picker uses an interface provided by Google which they recommend using. This change improves security by substantially reducing the access permission Construct needs for your Google Drive account, and was mainly motivated by Google making it increasingly difficult to maintain the broader access permission we were using previously. Hopefully it is not too difficult to adjust to the new workflow.\n\nWe'll be starting a new beta release cycle soon. Our team will be taking a well-earned break over the winter holiday, so the next beta release will be out in early January. If you'd like to help test it when it's out, try the beta release opt-in: choose *Notify me about updates for beta releases* in Settings. Stay tuned for more updates!",
+    "changelog": [
+      {
+        "category": "Scripting updates",
+        "items": [
+          "Fix incorrect type definitions for Sprite families (regression r514)"
+        ]
+      }
+    ]
+  },
+  {
+    "branchName": "Stable",
     "releaseName": "r506.4",
     "shortDescription": "Patch release",
     "publishDate": 1794844366,

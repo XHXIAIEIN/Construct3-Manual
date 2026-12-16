@@ -1,7 +1,7 @@
 ---
 title: "Common features"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/plugin-reference/common-features"
-release: 506.4
+release: 515
 ---
 
 ## On this page

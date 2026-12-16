@@ -1,7 +1,7 @@
 ---
 title: "Delete a Team"
 source: "https://www.construct.net/en/game-services/manuals/game-services/leaderboards/api-end-points/teams/delete-team"
-release: 506.4
+release: 515
 ---
 
 ## On this page

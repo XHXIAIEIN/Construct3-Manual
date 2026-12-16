@@ -1,7 +1,7 @@
 ---
 title: "IProject interface"
 source: "https://www.construct.net/en/make-games/manuals/addon-sdk/reference/model-interfaces/iproject"
-release: 506.4
+release: 515
 ---
 
 ## On this page

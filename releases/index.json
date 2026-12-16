@@ -1,15 +1,15 @@
 {
-  "generated": "2026-11-18T19:16:17.945Z",
+  "generated": "2026-12-16T20:29:25.106Z",
   "source": "https://www.construct.net/en/make-games/releases",
   "branches": {
     "beta": {
       "name": "Beta",
-      "count": 514,
+      "count": 518,
       "latest": {
-        "releaseName": "r511",
-        "shortDescription": "3D line-of-sight; 3D model authored origin; bug fixes & more",
-        "publishDate": 1794931018,
-        "viewDetailsURL": "https://www.construct.net/en/make-games/releases/beta/r511"
+        "releaseName": "r514.2",
+        "shortDescription": "Hotfix",
+        "publishDate": 1796823949,
+        "viewDetailsURL": "https://www.construct.net/en/make-games/releases/beta/r514-2"
       }
     },
     "lts": {
@@ -24,12 +24,12 @@
     },
     "stable": {
       "name": "Stable",
-      "count": 102,
+      "count": 103,
       "latest": {
-        "releaseName": "r506.4",
-        "shortDescription": "Patch release",
-        "publishDate": 1794844366,
-        "viewDetailsURL": "https://www.construct.net/en/make-games/releases/stable/r506-4"
+        "releaseName": "r515",
+        "shortDescription": "Stable release: 3D collisions; 3D model improvements; JPEG XL & more",
+        "publishDate": 1797246191,
+        "viewDetailsURL": "https://www.construct.net/en/make-games/releases/stable/r515"
       }
     }
   }

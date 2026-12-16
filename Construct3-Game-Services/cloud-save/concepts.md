@@ -1,7 +1,7 @@
 ---
 title: "Cloud Save Concepts"
 source: "https://www.construct.net/en/game-services/manuals/game-services/cloud-save/concepts"
-release: 506.4
+release: 515
 ---
 
 ## On this page

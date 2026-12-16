@@ -1,7 +1,7 @@
 ---
 title: "Set XP"
 source: "https://www.construct.net/en/game-services/manuals/game-services/xp/api-end-points/xp/set-xp"
-release: 506.4
+release: 515
 ---
 
 ## On this page

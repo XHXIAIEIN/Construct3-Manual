@@ -1,7 +1,7 @@
 ---
 title: "IContainer interface"
 source: "https://www.construct.net/en/make-games/manuals/addon-sdk/reference/object-interfaces/icontainer"
-release: 506.4
+release: 515
 ---
 
 ## On this page

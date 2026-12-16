@@ -1,6 +1,136 @@
 [
   {
     "branchName": "Beta",
+    "releaseName": "r514.2",
+    "shortDescription": "Hotfix",
+    "publishDate": 1796823949,
+    "publishDateISO": "2026-12-09T13:45:49.138Z",
+    "viewDetailsURL": "https://www.construct.net/en/make-games/releases/beta/r514-2",
+    "launchURL": "https://editor.construct.net/r514-2/",
+    "notes": "We had planned a stable release imminently, but a potentially serious issue affecting some file system operations with Windows WebView2 exports was reported today. We want to make sure this is resolved as soon as possible and prior to the next stable release. We have implemented a workaround for the issue and in order to verify things are working again, we are releasing one more beta patch release. We are now aiming to have a stable release out next week to still have it out before the holiday season.",
+    "changelog": [
+      {
+        "category": "Bug Fixes",
+        "items": [
+          "[FIX] Windows WebView2: work around bug causing some File System operations to fail"
+        ]
+      }
+    ]
+  },
+  {
+    "branchName": "Beta",
+    "releaseName": "r514",
+    "shortDescription": "Some more bug fixes",
+    "publishDate": 1796657542,
+    "publishDateISO": "2026-12-07T15:32:22.788Z",
+    "viewDetailsURL": "https://www.construct.net/en/make-games/releases/beta/r514",
+    "launchURL": "https://editor.construct.net/r514/",
+    "notes": "A few more bugs came up that we wanted to have fixed in this release cycle, so we have one more beta release this week. We're hoping to have a stable release out either later this week or next week depending on if anything else comes up. Happy testing!",
+    "changelog": [
+      {
+        "category": "Bug Fixes",
+        "items": [
+          "3D model: transformations not resetting properly after changing animations",
+          "3D model: crash duplicating 3D model instance which is also a template",
+          "Dictionary: CurrentKey/CurrentValue expressions reset after recursive 'For each key'"
+        ]
+      },
+      {
+        "category": "Scripting updates",
+        "items": [
+          "Fix IRuntime destroyMultiple() throwing when called with IInstance",
+          "Array, Binary Data, Dictionary and JSON type definitions incorrectly derived from IWorldInstance",
+          "Allow boolean type for CallFunctionParameter",
+          "Add missing type definitions for Text/SpriteFont method typewriterFinish()",
+          "Add missing type definitions for ISpriteObjectType",
+          "Fix some type definitions for I3DModelInstance"
+        ]
+      }
+    ]
+  },
+  {
+    "branchName": "Beta",
+    "releaseName": "r513",
+    "shortDescription": "New example; bug fixes",
+    "publishDate": 1796139885,
+    "publishDateISO": "2026-12-01T15:44:45.415Z",
+    "viewDetailsURL": "https://www.construct.net/en/make-games/releases/beta/r513",
+    "launchURL": "https://editor.construct.net/r513/",
+    "notes": "We're aiming to have a new stable release out before the winter holidays, and our continued focus on reliability means we just have a few fixes and changes for this week's release. We also have a great new example though which is especially worth a try if you happen to have a MIDI device around! All being well, barring any unexpected surprises, we should be able to make a stable release next week. Happy testing!",
+    "changelog": [
+      {
+        "category": "New Additions",
+        "items": [
+          "New example 'UnBEATable 3000'"
+        ]
+      },
+      {
+        "category": "Changes",
+        "items": [
+          "Windows WebView2: only export overlay DLL when exporting with corresponding Steam mode"
+        ]
+      },
+      {
+        "category": "Bug Fixes",
+        "items": [
+          "Crash opening multiple projects",
+          "Timeline Bar: keyframes difficult to select after resizing or moving the pane",
+          "Timeline Bar: pointer becoming unresponsive after deleting a keyframe directly underneath it"
+        ]
+      }
+    ]
+  },
+  {
+    "branchName": "Beta",
+    "releaseName": "r512",
+    "shortDescription": "Google Drive update; bug fixes; new example",
+    "publishDate": 1795607650,
+    "publishDateISO": "2026-11-25T11:54:10.022Z",
+    "viewDetailsURL": "https://www.construct.net/en/make-games/releases/beta/r512",
+    "launchURL": "https://editor.construct.net/r512/",
+    "notes": "We're now working our way towards a stable release, so as usual our focus switches to bug fixes and reliability. However there is one more significant change in this release: Google Drive cloud saves now use Google's own picker dialog. The reason for this is the previous Google Drive cloud save required a broad access permission, and over time Google have made it harder and harder to maintain this permission for web apps like Construct. Therefore we've decided to change the Google Drive implementation to use the Google Drive picker as it requires much narrower permission to use, which also helps ensure the security and privacy of your Google Drive files. The workflow is now different for accessing your files on Google Drive, but we think it should not be too difficult to adjust.\n\nOther changes in this release include a great new example making use of 3D lighting, a new option to use authored sizes for 3D models, the ability to set renderer scissor rectangles in the SDK, and as ever a batch of bug fixes. Happy testing!",
+    "changelog": [
+      {
+        "category": "New Additions",
+        "items": [
+          "Properties Bar: option to resize 3D models to their authored sizes",
+          "New example 'Sector flooded'"
+        ]
+      },
+      {
+        "category": "Changes",
+        "items": [
+          "Cloud save: change Google Drive to use new picker interface",
+          "Alter ordering of files when saving .c3p files to improve recoverability if end of file truncated",
+          "Windows WebView2: update to WebView2 SDK v1.0.4370.26"
+        ]
+      },
+      {
+        "category": "Bug Fixes",
+        "items": [
+          "Layout View: possible error when using WebGL rendering (regression r497)",
+          "Layout view: crash using selection box with 3D models (regression r511)",
+          "Timelines: audio tracks not playing audio at runtime (regression r500)",
+          "Timelines: audio tracks not working as expected when a timeline is set to loop",
+          "Instances Bar: scroll into view not working as expected in 3D view"
+        ]
+      },
+      {
+        "category": "SDK updates",
+        "items": [
+          "Add editor/runtime renderer methods to set/remove scissor rectangle"
+        ]
+      },
+      {
+        "category": "Scripting updates",
+        "items": [
+          "3D model: fix typo in Typescript definition"
+        ]
+      }
+    ]
+  },
+  {
+    "branchName": "Beta",
     "releaseName": "r511",
     "shortDescription": "3D line-of-sight; 3D model authored origin; bug fixes & more",
     "publishDate": 1794931018,

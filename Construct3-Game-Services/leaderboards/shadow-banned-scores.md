@@ -1,7 +1,7 @@
 ---
 title: "Shadow Banned Scores"
 source: "https://www.construct.net/en/game-services/manuals/game-services/leaderboards/shadow-banned-scores"
-release: 506.4
+release: 515
 ---
 
 ## On this page

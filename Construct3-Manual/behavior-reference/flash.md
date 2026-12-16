@@ -1,7 +1,7 @@
 ---
 title: "Flash behavior"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/behavior-reference/flash"
-release: 506.4
+release: 515
 ---
 
 ## On this page

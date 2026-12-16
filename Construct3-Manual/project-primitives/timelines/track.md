@@ -1,7 +1,7 @@
 ---
 title: "Timeline track"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/project-primitives/timelines/track"
-release: 506.4
+release: 515
 ---
 
 ## On this page

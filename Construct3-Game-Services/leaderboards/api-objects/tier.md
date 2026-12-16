@@ -1,7 +1,7 @@
 ---
 title: "Tier Object"
 source: "https://www.construct.net/en/game-services/manuals/game-services/leaderboards/api-objects/tier"
-release: 506.4
+release: 515
 ---
 
 ## On this page

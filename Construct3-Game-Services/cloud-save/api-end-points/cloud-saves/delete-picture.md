@@ -1,7 +1,7 @@
 ---
 title: "Delete Picture"
 source: "https://www.construct.net/en/game-services/manuals/game-services/cloud-save/api-end-points/cloud-saves/delete-picture"
-release: 506.4
+release: 515
 ---
 
 ## On this page

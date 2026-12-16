@@ -1,7 +1,7 @@
 ---
 title: "ILayer interface"
 source: "https://www.construct.net/en/make-games/manuals/addon-sdk/reference/model-interfaces/ilayer"
-release: 506.4
+release: 515
 ---
 
 ## On this page
