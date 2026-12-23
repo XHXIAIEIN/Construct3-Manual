@@ -1,7 +1,7 @@
 ---
 title: "Coding in Construct"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/scripting/using-scripting/coding-in-construct"
-release: 515
+release: 515.2
 ---
 
 ## On this page

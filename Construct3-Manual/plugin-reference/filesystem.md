@@ -1,7 +1,7 @@
 ---
 title: "File System"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/plugin-reference/filesystem"
-release: 515
+release: 515.2
 ---
 
 ## On this page
@@ -26,14 +26,16 @@ When using JavaScript or TypeScript coding, the features of this object can be a
 
 ## Browser/platform support
 
-For the File System plugin features to work, the browser must support the full File System Access API. (Note that *Origin Private File System* or OPFS is not used by the File System plugin.) As of November 2024 this is only supported in Chrome and Edge (and most other Chromium-based browsers) on desktop. Notably this means Firefox and Safari are not currently supported. However it is also supported in the Windows WebView2, macOS WKWebView and Linux CEF exporters.
+For the picker dialog features to work, the browser must support the full File System Access API. As of December 2026 this is only supported in Chrome and Edge (and most other Chromium-based browsers) on desktop. Notably this means Firefox and Safari do not currently support the picker dialogs. However it is also supported in the Windows WebView2, macOS WKWebView and Linux CEF exporters.
 
 > **Tip**  
-> The macOS WKWebView export option is based on the Safari browser engine, but Construct has extended it to support the File System plugin features even though the Safari browser does not support the File System Access API. Therefore you can rely on File System plugin features working in macOS WKWebView exports.
+> The macOS WKWebView export option is based on the Safari browser engine, but Construct has extended it to support the File System plugin features even though the Safari browser does not support the File System Access API. Therefore you can rely on all File System plugin features working in macOS WKWebView exports.
+
+You can also use this plugin for storage in browsers without needing any picker dialogs, including browsers that do not support the full File System Access API, using the special folder picker tag `"<current-app-data>"`. This saves data to a folder in the [Origin Private File System (OPFS)](https://developer.mozilla.org/en-US/docs/Web/API/File_System_API/Origin_private_file_system). This is essentially a hidden folder where you can write any files or subfolders you like, but they won't generally be discoverable via the system file explorer. However this has broad support in all major browsers. It also provides a useful way to make your project more portable between browsers and desktop apps, since in a desktop export the `"<current-app-data>"` folder becomes the actual system app data folder, and so a project writing to this folder in the browser will seamlessly switch over from writing to the OPFS to the real file system in a desktop export.
 
 ## Browser permissions model
 
-Browsers impose security restrictions to ensure that general web browsing is safe. Therefore they start with **no access to local files or folders** at all. The only way to gain access to local files and folders in a browser is to show a **picker** - a "save file" dialog, an "open file" dialog, or a "pick folder" dialog.
+Browsers impose security restrictions to ensure that general web browsing is safe. Therefore they start with **no access to local files or folders** at all. The only folder that can be written to without any prompts is the special `"<current-app-data>"` folder, which in browsers is essentially a hidden browser-internal folder that only contains files or folders the project has written itself (via the OPFS). The only way to gain access to other local files and folders on the system in a browser is to show a **picker** - a "save file" dialog, an "open file" dialog, or a "pick folder" dialog.
 
 **Desktop exporters** like Windows WebView2 **are an exception to this rule** and can have direct access to certain special folders like the user's documents folder without any dialogs or permission prompts - see below for more details. However in a browser, once the user has successfully completed a picker by making a selection and clicking OK, then permission to access the chosen files or folders is granted.
 
@@ -58,6 +60,9 @@ In summary picker tags are required in order to identify the files and folders t
 
 In Windows WebView2, macOS WKWebView and Linux CEF exports, the browser permission model can be bypassed to directly access folders such as the user's documents folder. This is done by using pre-defined folder picker tags like "<documents>". These act like the folder was already picked on startup. You can check if these are available on startup by using the *Has picker tag* condition. If available then actions like *Write text file* can write to picker tag "<documents>" folder path "test.txt", in order to write "text.txt" in the user's Documents folder, without showing any picker dialog or permission prompts at all.
 
+> **Tip**  
+> As noted previously, in browsers the `"<current-app-data>"` picker tag can still be used, and data will be written to the Origin Private File System (OPFS).
+
 The full table of pre-defined picker tags for known folders is listed below. Note not all of these are guaranteed to be available: a system may not have some types of folders, in which case *Has picker tag* will be false even in a desktop export.
 
 ### macOS App Sandbox
@@ -79,6 +84,7 @@ Note the example paths shown in this table are for illustrative purposes only - 
 | *macOS* | /path/to/executable/www |
 | *Linux* | /path/to/executable/www |
 | **<current-app-data>** | The local app data folder for this specific application. |
+| *Browsers* | [Origin Private File System](https://developer.mozilla.org/en-US/docs/Web/API/File_System_API/Origin_private_file_system) (OPFS) |
 | *Windows* | C:\Users\username\AppData\Local\myapp |
 | *macOS* | /Users/username/Library/Application Support/com.myapp.id |
 | *Linux* | /home/username/.local/share/com.myapp.id |
@@ -139,7 +145,10 @@ Triggered after the *Show folder picker*, *Show open file picker* or *Show save 
 Triggered after the *Show folder picker*, *Show open file picker* or *Show save file picker* actions with a matching picker tag, depending on the result of the picker. A picker is completed when the user successfully chooses a file or folder and access is then granted to the selection. Cancelling a picker, or otherwise being unable to show a picker (e.g. due to not being in a user input trigger), will trigger *On picker error*.
 
 **Is supported**  
-True if file system features are supported. This depends on support for the File System Access API in the browser. If false then none of the features of the plugin will work.
+True if file system features are supported. This is always true in desktop exports, and in browsers depends on support for the Origin Private File System (OPFS), which allows writing to the special `"<current-app-data>"` folder picker tag (and is broadly supported in all major browsers). If false then none of the features of the plugin will work.
+
+> **Tip**  
+> Note this does not imply support for the file or folder picker dialogs. To check if those are supported, use the *Supports pickers* condition instead.
 
 **On file operation complete**  
 Triggered after any file or folder operation such as reading a file or creating a folder, with a matching file tag completes/fails.
@@ -155,6 +164,9 @@ Triggered after any file or folder operation such as reading a file or creating 
 
 **On dropped files**  
 Triggered when the user drags and drops files in to the window. The dropped files can be accessed using the special picker tag `<dropped-files>`. This allows accessing the dropped files as if the user picked a folder containing the files. The *FileCount* and *FileNameAt* expressions can also be immediately used to identify the number and names of the dropped files without having to use the *List content* action. The dropped files are read-only.
+
+**Supports pickers**  
+True when the browser/platform supports the file and folder picker dialogs. In browsers this requires full support for the File System Access API, but it is always supported in desktop exports.
 
 **Has file/folder**  
 Use this after the *List content* action to check whether a given file or folder exists in the returned list of files and folders. Note that this checks for the specified type of item - so for example if checking whether a folder exists, and the given name does exist but is actually a file, then the condition will be false. You must choose whether to check for the file name case-sensitively; note that typically on Windows and macOS file names are not case sensitive, but on Linux they are.

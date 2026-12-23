@@ -1,7 +1,7 @@
 ---
 title: "Change Player Name"
 source: "https://www.construct.net/en/game-services/manuals/game-services/authentication/api-end-points/players/change-player-name"
-release: 515
+release: 515.2
 ---
 
 ## On this page

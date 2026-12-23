@@ -1,7 +1,7 @@
 ---
 title: "Get Active Bonuses"
 source: "https://www.construct.net/en/game-services/manuals/game-services/xp/api-end-points/bonuses/list-active"
-release: 515
+release: 515.2
 ---
 
 ## On this page

@@ -1,7 +1,7 @@
 ---
 title: "3D Camera"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/plugin-reference/3d-camera"
-release: 515
+release: 515.2
 ---
 
 ## On this page

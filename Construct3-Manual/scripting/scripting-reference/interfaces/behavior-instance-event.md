@@ -1,7 +1,7 @@
 ---
 title: "Behavior instance event"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/scripting/scripting-reference/interfaces/behavior-instance-event"
-release: 515
+release: 515.2
 ---
 
 ## On this page

@@ -1,7 +1,7 @@
 ---
 title: "Mobile IAP"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/plugin-reference/mobile-iap"
-release: 515
+release: 515.2
 ---
 
 ## On this page

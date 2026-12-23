@@ -1,7 +1,7 @@
 ---
 title: "Delete Scores"
 source: "https://www.construct.net/en/game-services/manuals/game-services/leaderboards/api-end-points/scores/delete-scores"
-release: 515
+release: 515.2
 ---
 
 ## On this page

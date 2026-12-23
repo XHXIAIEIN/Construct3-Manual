@@ -1,7 +1,7 @@
 ---
 title: "Persisting browser storage"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/tips-and-guides/persisting-browser-storage"
-release: 515
+release: 515.2
 ---
 
 ## On this page

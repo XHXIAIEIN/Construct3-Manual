@@ -1,7 +1,7 @@
 ---
 title: "XP Bonus Object"
 source: "https://www.construct.net/en/game-services/manuals/game-services/achievements/api-objects/xp-bonus"
-release: 515
+release: 515.2
 ---
 
 ## On this page

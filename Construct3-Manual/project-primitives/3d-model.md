@@ -1,7 +1,7 @@
 ---
 title: "3D Model"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/project-primitives/3d-model"
-release: 515
+release: 515.2
 ---
 
 ## On this page

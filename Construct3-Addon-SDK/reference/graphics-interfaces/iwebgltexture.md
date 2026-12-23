@@ -1,7 +1,7 @@
 ---
 title: "IWebGLTexture interface"
 source: "https://www.construct.net/en/make-games/manuals/addon-sdk/reference/graphics-interfaces/iwebgltexture"
-release: 515
+release: 515.2
 ---
 
 ## On this page

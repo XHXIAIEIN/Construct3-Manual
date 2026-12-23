@@ -1,7 +1,7 @@
 ---
 title: "Player Shadow Ban Object"
 source: "https://www.construct.net/en/game-services/manuals/game-services/leaderboards/api-objects/player-shadow-ban"
-release: 515
+release: 515.2
 ---
 
 ## On this page

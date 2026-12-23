@@ -1,7 +1,7 @@
 ---
 title: "Country Ranks"
 source: "https://www.construct.net/en/game-services/manuals/game-services/leaderboards/settings/country-rankings"
-release: 515
+release: 515.2
 ---
 
 ## On this page

@@ -1,6 +1,26 @@
 [
   {
     "branchName": "Stable",
+    "releaseName": "r515.2",
+    "shortDescription": "Patch release",
+    "publishDate": 1797516973,
+    "publishDateISO": "2026-12-17T14:16:13.872Z",
+    "viewDetailsURL": "https://www.construct.net/en/make-games/releases/stable/r515-2",
+    "launchURL": "https://editor.construct.net",
+    "notes": "Some issues came up with the recent release of r515 which we're aiming to have sorted before the team are off for the winter holiday break, so we're releasing a patch update to correct a few things. We have had some reports of issues using the new Google Drive cloud save option, and while we've been unable to reproduce any specific issues ourselves, we've made a range of changes anyway, including providing better diagnostic information in case there are still issues (if anything still goes wrong with it, please press F12 and check the browser console for further details).\n\nPlease remember if you run into a problem with Construct, the best thing to do is to [file an issue](https://github.com/Scirra/Construct-bugs) following all the guidelines. If you only mention a problem in a comment or forum post, it is unlikely we can do anything to help - all too often some key information was missed out and we can't find a way to see what you're seeing. The bug report process is designed to collect enough information to make sure we can actually fix any problem there might be!\n\nIn case you missed them, see the [r515 release notes here](https://www.construct.net/en/make-games/releases/stable/r515), and note that due to the winter holiday the next beta release will be out in early January.",
+    "changelog": [
+      {
+        "category": "Bug Fixes",
+        "items": [
+          "Various fixes and improvements for new Google Drive cloud save option",
+          "Timelines: consecutive playbacks of the same timeline not producing the expected results",
+          "Crash opening Settings dialog in browsers not supporting File System Access API"
+        ]
+      }
+    ]
+  },
+  {
+    "branchName": "Stable",
     "releaseName": "r515",
     "shortDescription": "Stable release: 3D collisions; 3D model improvements; JPEG XL & more",
     "publishDate": 1797246191,

@@ -1,7 +1,7 @@
 ---
 title: "Configuring effects"
 source: "https://www.construct.net/en/make-games/manuals/addon-sdk/guide/configuring-effects"
-release: 515
+release: 515.2
 ---
 
 ## On this page
