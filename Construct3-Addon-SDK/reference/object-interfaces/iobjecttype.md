@@ -1,7 +1,7 @@
 ---
 title: "IObjectType interface"
 source: "https://www.construct.net/en/make-games/manuals/addon-sdk/reference/object-interfaces/iobjecttype"
-release: 515
+release: 515.2
 ---
 
 ## On this page

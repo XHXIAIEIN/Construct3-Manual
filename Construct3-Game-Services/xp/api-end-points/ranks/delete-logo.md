@@ -1,7 +1,7 @@
 ---
 title: "Delete Rank Logo"
 source: "https://www.construct.net/en/game-services/manuals/game-services/xp/api-end-points/ranks/delete-logo"
-release: 515
+release: 515.2
 ---
 
 ## On this page

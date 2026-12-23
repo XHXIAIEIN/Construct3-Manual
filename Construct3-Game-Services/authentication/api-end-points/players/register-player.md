@@ -1,7 +1,7 @@
 ---
 title: "Register a Player"
 source: "https://www.construct.net/en/game-services/manuals/game-services/authentication/api-end-points/players/register-player"
-release: 515
+release: 515.2
 ---
 
 ## On this page

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T20:29:25.106Z",
+  "generated": "2026-12-23T17:41:03.450Z",
   "source": "https://www.construct.net/en/make-games/releases",
   "branches": {
     "beta": {
@@ -24,12 +24,12 @@
     },
     "stable": {
       "name": "Stable",
-      "count": 103,
+      "count": 104,
       "latest": {
-        "releaseName": "r515",
-        "shortDescription": "Stable release: 3D collisions; 3D model improvements; JPEG XL & more",
-        "publishDate": 1797246191,
-        "viewDetailsURL": "https://www.construct.net/en/make-games/releases/stable/r515"
+        "releaseName": "r515.2",
+        "shortDescription": "Patch release",
+        "publishDate": 1797516973,
+        "viewDetailsURL": "https://www.construct.net/en/make-games/releases/stable/r515-2"
       }
     }
   }

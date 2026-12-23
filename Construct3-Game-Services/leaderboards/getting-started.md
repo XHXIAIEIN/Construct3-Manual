@@ -1,7 +1,7 @@
 ---
 title: "Getting Started With Leaderboards"
 source: "https://www.construct.net/en/game-services/manuals/game-services/leaderboards/getting-started"
-release: 515
+release: 515.2
 ---
 
 ## On this page

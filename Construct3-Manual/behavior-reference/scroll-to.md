@@ -1,7 +1,7 @@
 ---
 title: "Scroll To behavior"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/behavior-reference/scroll-to"
-release: 515
+release: 515.2
 ---
 
 ## On this page

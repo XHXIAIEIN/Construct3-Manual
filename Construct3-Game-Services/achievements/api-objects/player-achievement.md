@@ -1,7 +1,7 @@
 ---
 title: "Player Achievement Object"
 source: "https://www.construct.net/en/game-services/manuals/game-services/achievements/api-objects/player-achievement"
-release: 515
+release: 515.2
 ---
 
 ## On this page

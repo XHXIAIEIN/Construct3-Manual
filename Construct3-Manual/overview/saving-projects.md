@@ -1,7 +1,7 @@
 ---
 title: "Saving projects"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/overview/saving-projects"
-release: 515
+release: 515.2
 ---
 
 ## On this page
@@ -20,14 +20,14 @@ In Construct, there are several ways you can save your work. By default pressing
 
 You can save your work to a cloud storage services, allowing you to access your work wherever you go. Since Construct runs in the browser and can be used on any device, this is a great way to ensure you can carry on from where you left off no matter which device you end up using. Many cloud storage services also provide built-in backups and file histories, helping ensure your work is safe even in the face of disaster.
 
-Construct currently supports [Google Drive](https://www.google.com/drive), [Microsoft OneDrive](https://onedrive.live.com/) and [Dropbox](https://www.dropbox.com/). The first time you select `Menu › Project › Save as › Cloud save`, a dialog will appear asking you to choose one of the supported services. When you choose one, you'll be prompted to log in to your cloud storage account, so Construct has permission to save and open files from your account. Once you've entered your details they will be remembered, so you can keep using Cloud Save without having to keep entering your details.
+Construct currently supports [Google Drive](https://www.google.com/drive), [Microsoft OneDrive](https://onedrive.live.com/) and [Dropbox](https://www.dropbox.com/). You can save a project to Google Drive using the menu option `Menu › Project › Save as › Save to Google Drive` where you'll be prompted to sign in to a Google account and grant permission for Construct to access certain files and folders. The other services are available with the option `Menu › Project › Save as › Save to Dropbox/OneDrive`. The first time you select that option, a dialog will appear asking you to choose one of the supported services. When you choose one, you'll be prompted to log in to your cloud storage account, so Construct has permission to save and open files from your account. Once you've entered your details they will be remembered, so you can keep using Cloud Save without having to keep entering your details.
 
 > **Tip**  
 > Remember that your Cloud Save login is separate to your Construct login. The fact you are signed in to one does not automatically mean you are signed in to the other.
 
 When you press **Save** with a Cloud Save project, Construct will save your project and upload it to your cloud storage account. The upload will continue in the background showing the upload status in the corner of the window, allowing you to continue working on your project. Note you cannot save again until the upload completes.
 
-Next time you use Construct, you can choose `Menu › Project › Cloud open` to find your project again. It'll also appear in the **Recent projects** section of the [Start Page](../overview/start-page.md).
+Next time you use Construct, you can choose `Menu › Project › Open from Google Drive` or `Menu › Project › Open from Dropbox/OneDrive` to find your project again. It'll also appear in the **Recent projects** section of the [Start Page](../overview/start-page.md).
 
 ## Download a copy
 

@@ -1,7 +1,7 @@
 ---
 title: "Defining actions, conditions and expressions"
 source: "https://www.construct.net/en/make-games/manuals/addon-sdk/guide/defining-aces"
-release: 515
+release: 515.2
 ---
 
 ## On this page

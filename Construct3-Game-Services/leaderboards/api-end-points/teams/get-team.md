@@ -1,7 +1,7 @@
 ---
 title: "Get a Team"
 source: "https://www.construct.net/en/game-services/manuals/game-services/leaderboards/api-end-points/teams/get-team"
-release: 515
+release: 515.2
 ---
 
 ## On this page

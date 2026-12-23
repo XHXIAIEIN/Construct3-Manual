@@ -1,7 +1,7 @@
 ---
 title: "File System script interface"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/scripting/scripting-reference/plugin-interfaces/file-system"
-release: 515
+release: 515.2
 ---
 
 ## On this page
@@ -56,7 +56,13 @@ Add or remove a callback function for a File System event. See *File System even
 Add or remove a callback function for a File System event. See *File System events* above for more information.
 
 **isSupported**  
-A read-only boolean indicating if file system features are supported. This depends on support for the File System Access API in the browser. If false then none of the file system APIs will work.
+A read-only boolean indicating if file system features are supported. This is always true in desktop exports, and in browsers depends on support for the Origin Private File System (OPFS), which allows writing to the special `"<current-app-data>"` folder picker tag (and is broadly supported in all major browsers). If false then none of the features of the plugin will work.
+
+> **Tip**  
+> Note this does not imply support for the file or folder picker dialogs. To check if those are supported, check `supportsPickers` instead.
+
+**supportsPickers**  
+A read-only boolean indicating if the browser/platform supports the file and folder picker dialogs. In browsers this requires full support for the File System Access API, but it is always supported in desktop exports.
 
 **desktopFeaturesSupported**  
 A read-only boolean indicating whether desktop-specific features are available. This is only the case when running after using a supported desktop export option. When true, the known folder pickers like `"<documents>"` can be used (providing they are available - use the `hasPickerTag()` method to check), as well as the desktop-specific methods like `runFile()` and `shellOpen()`.

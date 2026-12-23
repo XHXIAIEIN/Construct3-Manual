@@ -1,7 +1,7 @@
 ---
 title: "Exporting with Advanced minification"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/scripting/guides/advanced-minification"
-release: 515
+release: 515.2
 ---
 
 ## On this page

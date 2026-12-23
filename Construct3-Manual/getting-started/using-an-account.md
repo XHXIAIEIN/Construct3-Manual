@@ -1,7 +1,7 @@
 ---
 title: "Using an account"
 source: "https://www.construct.net/en/make-games/manuals/construct-3/getting-started/using-an-account"
-release: 515
+release: 515.2
 ---
 
 ## On this page
